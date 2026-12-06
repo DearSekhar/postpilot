@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Regulatory reporting pipeline",
-    "category": "Cloud Architecture",
-    "date": "2026-11-13",
-    "industry": "Banking & Payments",
-    "problem_id": "finance_regulatory_reporting",
-    "diagram_style": "hierarchy",
-    "post_format": "industry_problem"
-  },
-  {
     "topic": "Function cold start for B2B",
     "category": "Performance & Observability",
     "date": "2026-11-14",
@@ -153,6 +144,15 @@
     "industry": "Healthcare",
     "problem_id": "healthcare_claims_backlog",
     "diagram_style": "architecture",
+    "post_format": "industry_problem"
+  },
+  {
+    "topic": "Strangler migration for loan integrations",
+    "category": "Azure Integration",
+    "date": "2026-12-06",
+    "industry": "Mortgage & Lending",
+    "problem_id": "mortgage_legacy_middleware_retirement",
+    "diagram_style": "hierarchy",
     "post_format": "industry_problem"
   }
 ]
