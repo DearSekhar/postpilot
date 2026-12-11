@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Pipeline caching cuts .NET CI cost",
-    "category": "Performance & Observability",
-    "date": "2026-11-17",
-    "diagram_style": "concept",
-    "post_format": "cost_or_perf_numbers"
-  },
-  {
     "topic": "LLMOps Strategy Choice",
     "category": "Enterprise AI",
     "date": "2026-11-19",
@@ -158,5 +151,12 @@
     "date": "2026-12-10",
     "diagram_style": "concept",
     "post_format": "common_mistake"
+  },
+  {
+    "topic": "Cosmos vs SQL for multi-tenant SaaS",
+    "category": "Cloud Architecture",
+    "date": "2026-12-11",
+    "diagram_style": "architecture",
+    "post_format": "x_vs_y"
   }
 ]
