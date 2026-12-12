@@ -1,12 +1,5 @@
 [
   {
-    "topic": "LLMOps Strategy Choice",
-    "category": "Enterprise AI",
-    "date": "2026-11-19",
-    "diagram_style": "architecture",
-    "post_format": "contrarian_take"
-  },
-  {
     "topic": "Event Hub vs Service Bus",
     "category": "Distributed Systems",
     "date": "2026-11-20",
@@ -158,5 +151,12 @@
     "date": "2026-12-11",
     "diagram_style": "architecture",
     "post_format": "x_vs_y"
+  },
+  {
+    "topic": "LLM fine-tuning myth",
+    "category": "Enterprise AI",
+    "date": "2026-12-12",
+    "diagram_style": "hierarchy",
+    "post_format": "myth_vs_reality"
   }
 ]
