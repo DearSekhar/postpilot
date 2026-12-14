@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Vector catalog search",
-    "category": "Enterprise AI",
-    "date": "2026-11-21",
-    "industry": "Retail & E-commerce",
-    "problem_id": "a_fashion_e_commerce_site",
-    "diagram_style": "concept",
-    "post_format": "industry_problem"
-  },
-  {
     "topic": "Predictive No-Show Reminders",
     "category": "Enterprise AI",
     "date": "2026-11-22",
@@ -158,5 +149,12 @@
     "date": "2026-12-13",
     "diagram_style": "concept",
     "post_format": "cost_or_perf_numbers"
+  },
+  {
+    "topic": "Edge inference vs central LLM",
+    "category": "Enterprise AI",
+    "date": "2026-12-14",
+    "diagram_style": "architecture",
+    "post_format": "contrarian_take"
   }
 ]
