@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Pre-auth fraud scoring",
-    "category": "Enterprise AI",
-    "date": "2026-11-26",
-    "industry": "Banking & Payments",
-    "problem_id": "finance_fraud_latency",
-    "diagram_style": "hierarchy",
-    "post_format": "industry_problem"
-  },
-  {
     "topic": "common_mistake \u2014 idle Service Bus subscriptions",
     "category": "Cloud Architecture",
     "date": "2026-11-27",
@@ -153,6 +144,15 @@
     "industry": "Healthcare",
     "problem_id": "home_health_agencies_receive_raw",
     "diagram_style": "architecture",
+    "post_format": "industry_problem"
+  },
+  {
+    "topic": "Configurable loan modification decision engine",
+    "category": "Cloud Architecture",
+    "date": "2026-12-19",
+    "industry": "Mortgage & Lending",
+    "problem_id": "mortgage_decisioning_engine",
+    "diagram_style": "hierarchy",
     "post_format": "industry_problem"
   }
 ]
