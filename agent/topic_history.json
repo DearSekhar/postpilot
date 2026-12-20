@@ -1,12 +1,5 @@
 [
   {
-    "topic": "common_mistake \u2014 idle Service Bus subscriptions",
-    "category": "Cloud Architecture",
-    "date": "2026-11-27",
-    "diagram_style": "concept",
-    "post_format": "common_mistake"
-  },
-  {
     "topic": "Functions_vs_ContainerApps",
     "category": "Cloud Architecture",
     "date": "2026-11-29",
@@ -153,6 +146,15 @@
     "industry": "Mortgage & Lending",
     "problem_id": "mortgage_decisioning_engine",
     "diagram_style": "hierarchy",
+    "post_format": "industry_problem"
+  },
+  {
+    "topic": "Demand forecast integration",
+    "category": "Azure Integration",
+    "date": "2026-12-20",
+    "industry": "Consumer Packaged Goods & Food Manufacturing",
+    "problem_id": "retail_demand_forecasts_arrive_as",
+    "diagram_style": "architecture",
     "post_format": "industry_problem"
   }
 ]
