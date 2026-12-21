@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Functions_vs_ContainerApps",
-    "category": "Cloud Architecture",
-    "date": "2026-11-29",
-    "diagram_style": "architecture",
-    "post_format": "x_vs_y"
-  },
-  {
     "topic": "RAG vector store myth",
     "category": "Enterprise AI",
     "date": "2026-11-29",
@@ -155,6 +148,15 @@
     "industry": "Consumer Packaged Goods & Food Manufacturing",
     "problem_id": "retail_demand_forecasts_arrive_as",
     "diagram_style": "architecture",
+    "post_format": "industry_problem"
+  },
+  {
+    "topic": "KYC automation pipeline",
+    "category": "Enterprise AI",
+    "date": "2026-12-21",
+    "industry": "Banking & Payments",
+    "problem_id": "banking_kyc_document_review",
+    "diagram_style": "hierarchy",
     "post_format": "industry_problem"
   }
 ]
