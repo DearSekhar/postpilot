@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Service Bus retry cost leak",
-    "category": "Performance & Observability",
-    "date": "2026-12-01",
-    "diagram_style": "concept",
-    "post_format": "cost_or_perf_numbers"
-  },
-  {
     "topic": "Agentic vs deterministic orchestration",
     "category": "Enterprise AI",
     "date": "2026-12-02",
@@ -158,5 +151,12 @@
     "date": "2026-12-22",
     "diagram_style": "concept",
     "post_format": "common_mistake"
+  },
+  {
+    "topic": "Event Grid vs Service Bus",
+    "category": "Azure Integration",
+    "date": "2026-12-23",
+    "diagram_style": "architecture",
+    "post_format": "x_vs_y"
   }
 ]
