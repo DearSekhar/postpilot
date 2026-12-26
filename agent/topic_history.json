@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Return fraud scoring",
-    "category": "Enterprise AI",
-    "date": "2026-12-04",
-    "industry": "Retail & E-commerce",
-    "problem_id": "retail_returns_fraud",
-    "diagram_style": "concept",
-    "post_format": "industry_problem"
-  },
-  {
     "topic": "Claims RAG Automation",
     "category": "Enterprise AI",
     "date": "2026-12-05",
@@ -158,5 +149,12 @@
     "date": "2026-12-25",
     "diagram_style": "concept",
     "post_format": "cost_or_perf_numbers"
+  },
+  {
+    "topic": "Agentic vs deterministic integration",
+    "category": "Distributed Systems",
+    "date": "2026-12-26",
+    "diagram_style": "architecture",
+    "post_format": "contrarian_take"
   }
 ]
