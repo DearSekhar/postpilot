@@ -1,14 +1,5 @@
 [
   {
-    "topic": "Strangler migration for loan integrations",
-    "category": "Azure Integration",
-    "date": "2026-12-06",
-    "industry": "Mortgage & Lending",
-    "problem_id": "mortgage_legacy_middleware_retirement",
-    "diagram_style": "hierarchy",
-    "post_format": "industry_problem"
-  },
-  {
     "topic": "Unified Shipment View",
     "category": "Distributed Systems",
     "date": "2026-12-08",
@@ -154,5 +145,14 @@
     "date": "2026-12-28",
     "diagram_style": "hierarchy",
     "post_format": "numbered_lessons"
+  },
+  {
+    "topic": "Fast product recommendation with vector search",
+    "category": "Enterprise AI",
+    "date": "2026-12-29",
+    "industry": "Retail & E-commerce",
+    "problem_id": "retail_personalization_latency",
+    "diagram_style": "concept",
+    "post_format": "industry_problem"
   }
 ]
