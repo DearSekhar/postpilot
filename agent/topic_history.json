@@ -1,12 +1,5 @@
 [
   {
-    "topic": "Default VM sizing in batch pipelines",
-    "category": "Cloud Architecture",
-    "date": "2026-12-10",
-    "diagram_style": "concept",
-    "post_format": "common_mistake"
-  },
-  {
     "topic": "Cosmos vs SQL for multi-tenant SaaS",
     "category": "Cloud Architecture",
     "date": "2026-12-11",
@@ -153,6 +146,15 @@
     "industry": "Mortgage & Lending",
     "problem_id": "mortgage_document_intake",
     "diagram_style": "hierarchy",
+    "post_format": "industry_problem"
+  },
+  {
+    "topic": "Promotion ROI Measurement",
+    "category": "Cloud Architecture",
+    "date": "2027-01-01",
+    "industry": "Consumer Packaged Goods & Food Manufacturing",
+    "problem_id": "cpg_trade_promotion_effectiveness",
+    "diagram_style": "architecture",
     "post_format": "industry_problem"
   }
 ]
